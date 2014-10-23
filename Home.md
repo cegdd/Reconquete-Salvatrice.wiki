@@ -1,6 +1,8 @@
 merci d'être ici et de vous intéresser au projet,
 voici la road-map :
 
+*résolution des bugs avec les cailloux
+
 *finir la capacité "coup de poing"
 
 +publié la version 0.3.3
