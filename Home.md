@@ -1,7 +1,7 @@
 merci d'être ici et de vous intéresser au projet,
 voici la road-map :
 
-*résolution des bugs avec les cailloux
+*résolution des bugs avec les objets à terre
 
 *finir la capacité "coup de poing"
 
