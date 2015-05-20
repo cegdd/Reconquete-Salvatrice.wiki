@@ -1,7 +1,6 @@
 merci d'être ici et de vous intéresser au projet,
 voici la road-map :
 
-barre clignotante (page d'accueuil)  
 "type de clavier" trop petit  
 pas assez d'indication dans le jeu  
 une poubelle pour jeter les objets  
