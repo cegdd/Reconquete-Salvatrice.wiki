@@ -1,7 +1,6 @@
 merci d'être ici et de vous intéresser au projet,
 voici la road-map :
 
-"type de clavier" trop petit  
 pas assez d'indication dans le jeu  
 une poubelle pour jeter les objets  
 afficher le nombre d'objet déjà possédé dans l'atelier  
