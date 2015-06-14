@@ -4,7 +4,6 @@ voici la road-map :
 pas assez d'indication dans le jeu  
 une poubelle pour jeter les objets  
 afficher le nombre d'objet déjà possédé dans l'atelier  
-ajouter des lance pierre plus puissant  
 désactivé le chat (pas de serveur actif actuellement)  
 finir le mode arcade  
 
