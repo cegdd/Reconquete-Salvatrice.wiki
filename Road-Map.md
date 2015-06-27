@@ -2,7 +2,6 @@ merci d'être ici et de vous intéresser au projet,
 voici la road-map :
 
 pas assez d'indication dans le jeu  
-une poubelle pour jeter les objets  
 afficher le nombre d'objet déjà possédé dans l'atelier  
 désactivé le chat (pas de serveur actif actuellement)  
 finir le mode arcade  
